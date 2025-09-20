@@ -6,7 +6,7 @@ A comprehensive AI-powered timetable generation system built with Next.js for ed
 
 Deploy your own instance:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/karthik05072005/timetable-sih)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/karthik05072005/ai-time-table)
 
 ## ✨ Features
 
@@ -41,8 +41,8 @@ Deploy your own instance:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/karthik05072005/timetable-sih.git
-   cd timetable-sih
+   git clone https://github.com/karthik05072005/ai-time-table.git
+   cd ai-time-table
    ```
 
 2. **Install dependencies**
@@ -85,7 +85,7 @@ Deploy your own instance:
 ## 📁 Project Structure
 
 ```
-timetable-sih/
+ai-time-table/
 ├── app/
 │   ├── api/              # API routes
 │   │   ├── auth/          # Authentication endpoints
@@ -167,8 +167,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 If you encounter any issues or have questions:
 
 1. Check the [documentation](docs/)
-2. Search [existing issues](https://github.com/karthik05072005/timetable-sih/issues)
-3. Create a [new issue](https://github.com/karthik05072005/timetable-sih/issues/new)
+2. Search [existing issues](https://github.com/karthik05072005/ai-time-table/issues)
+3. Create a [new issue](https://github.com/karthik05072005/ai-time-table/issues/new)
 
 ## 🏆 SIH 2024
 
